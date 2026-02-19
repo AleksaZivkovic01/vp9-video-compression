@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+output/
+output_h264/
+videos/output/
+*.pyc
+*.csv
